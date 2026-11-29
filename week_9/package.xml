@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>week_9</name>
+  <version>0.0.0</version>
+  <description>Navigating a simulated TurtleBot3 with Nav2, from nodes using nav2_simple_commander</description>
+  <maintainer email="pedro.ribeiro@york.ac.uk">ubuntu</maintainer>
+  <license>TODO: License declaration</license>
+
+  <!-- The simulation, Nav2 and RViz: week_9's launch.py includes week_8's launch files -->
+  <exec_depend>week_8</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>rcl_interfaces</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav2_simple_commander</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+  <!-- demos.launch.py: the TurtleBot4 depot simulation, and Nav2 -->
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>nav2_minimal_tb4_sim</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
